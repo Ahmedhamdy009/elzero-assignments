@@ -1,10 +1,10 @@
 # Week 05 — Lessons 30 To 37 (Control Flow: Conditions & Switch)
 
-> **الأسبوع الخامس — الدروس 30 إلى 37 (الشروط وجملة Switch)** — [العودة لفهرس C++](../README.md)
+> **الأسبوع الخامس — الدروس 30 إلى 37 — الشروط وجملة التبديل** — [العودة لفهرس C++](../README.md)
 
 ---
 
-## الدروس 30 إلى 35 — الشروط (If Conditions)
+## الدروس 30 إلى 35 — الشروط
 
 ### التكليف 01 — ✅ محلول
 
@@ -296,7 +296,7 @@ int main()
 }
 ```
 
-**الحل (2): حل تاني حذف الاقواس  والترتيب فقط** — [`solution-2.cpp`](./Lessons-30-to-35-Conditions/assignment-06/solution-2.cpp)
+**الحل (2): حل تاني حذف الاقواس والترتيب فقط** — [`solution-2.cpp`](./Lessons-30-to-35-Conditions/assignment-06/solution-2.cpp)
 
 ```cpp
 #include <iostream>
@@ -329,7 +329,7 @@ int main()
 
 ![التكليف 07](./Lessons-30-to-35-Conditions/assignment-07/question.png)
 
-**الحل (1): حل عن طريق ال  واسهلfor** — [`solution-1.cpp`](./Lessons-30-to-35-Conditions/assignment-07/solution-1.cpp)
+**الحل (1): حل عن طريق ال for واسهل** — [`solution-1.cpp`](./Lessons-30-to-35-Conditions/assignment-07/solution-1.cpp)
 
 ```cpp
 #include <iostream>
@@ -388,7 +388,7 @@ int main()
 }
 ```
 
-**الحل (3): فكرة حلوة  وهناك طرق ايضا لحلها عن طريق loop** — [`solution-3.cpp`](./Lessons-30-to-35-Conditions/assignment-07/solution-3.cpp)
+**الحل (3): فكرة حلوة وهناك طرق ايضا لحلها عن طريق loop** — [`solution-3.cpp`](./Lessons-30-to-35-Conditions/assignment-07/solution-3.cpp)
 
 ```cpp
 #include <iostream>
@@ -443,7 +443,7 @@ int main()
 
 ---
 
-## الدروس 36 إلى 37 — جملة Switch
+## الدروس 36 إلى 37 — جملة التبديل
 
 ### التكليف 01 — ✅ محلول
 

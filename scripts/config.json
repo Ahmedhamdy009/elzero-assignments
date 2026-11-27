@@ -1,0 +1,99 @@
+{
+  "cpp_weeks": {
+    "Week-01-Lessons-01-to-08-Intro-Syntax-Comments": {
+      "ar": "الأسبوع الأول — الدروس 01 إلى 08 — مقدمة وبنية اللغة والتعليقات",
+      "en": "Week 01 — Lessons 01 To 08 (Intro, Syntax & Comments)",
+      "lessons": "01 To 08"
+    },
+    "Week-02-Lessons-09-to-15-Variables": {
+      "ar": "الأسبوع الثاني — الدروس 09 إلى 15 — المتغيرات",
+      "en": "Week 02 — Lessons 09 To 15 (Variables)",
+      "lessons": "09 To 15"
+    },
+    "Week-03-Lessons-16-to-23-Data-Types": {
+      "ar": "الأسبوع الثالث — الدروس 16 إلى 23 — أنواع البيانات",
+      "en": "Week 03 — Lessons 16 To 23 (Data Types)",
+      "lessons": "16 To 23",
+      "task_notes": {
+        "assignment-07": [
+          {
+            "title": "ملحوظة مهمة عن جمع الأحرف والأرقام (ASCII & int)",
+            "file": "notes/char-and-int-addition.md"
+          }
+        ],
+        "assignment-08": [
+          {
+            "title": "أهم أنواع البيانات المستخدمة في C++",
+            "file": "notes/important-datatypes-cpp.md"
+          }
+        ],
+        "assignment-09": [
+          {
+            "title": "جدول ASCII الكامل",
+            "file": "notes/full-ascii-table.md"
+          }
+        ]
+      }
+    },
+    "Week-04-Lessons-24-to-29-Operators": {
+      "ar": "الأسبوع الرابع — الدروس 24 إلى 29 — المعاملات الحسابية والمنطقية",
+      "en": "Week 04 — Lessons 24 To 29 (Operators)",
+      "lessons": "24 To 29"
+    },
+    "Week-05-Lessons-30-to-37-Control-Flow": {
+      "ar": "الأسبوع الخامس — الدروس 30 إلى 37 — الشروط وجملة التبديل",
+      "en": "Week 05 — Lessons 30 To 37 (Control Flow: Conditions & Switch)",
+      "lessons": "30 To 37",
+      "subgroups": {
+        "Lessons-30-to-35-Conditions": "الدروس 30 إلى 35 — الشروط",
+        "Lessons-36-to-37-Switch": "الدروس 36 إلى 37 — جملة التبديل"
+      }
+    },
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings": {
+      "ar": "الأسبوع السادس — الدروس 38 إلى 46 — المصفوفات والنصوص",
+      "en": "Week 06 — Lessons 38 To 46 (Arrays & Strings)",
+      "lessons": "38 To 46"
+    },
+    "Week-07-Lessons-47-to-54-Loop": {
+      "ar": "الأسبوع السابع — الدروس 47 إلى 54 — الحلقات التكرارية",
+      "en": "Week 07 — Lessons 47 To 54 (Loop)",
+      "lessons": "47 To 54"
+    },
+    "Week-08-Lessons-55-to-66-Functions": {
+      "ar": "الأسبوع الثامن — الدروس 55 إلى 66 — الدوال",
+      "en": "Week 08 — Lessons 55 To 66 (Functions)",
+      "lessons": "55 To 66"
+    },
+    "Week-09-Lessons-67-to-74-Vector": {
+      "ar": "الأسبوع التاسع — الدروس 67 إلى 74 — المتجهات",
+      "en": "Week 09 — Lessons 67 To 74 (Vector)",
+      "lessons": "67 To 74"
+    }
+  },
+  "solution_labels": {
+    "Week-03-Lessons-16-to-23-Data-Types/assignment-04/solution.cpp": "الحل — حل فهم",
+    "Week-03-Lessons-16-to-23-Data-Types/assignment-10/solution.cpp": "الحل — حل مهم + ملحوظة",
+    "Week-03-Lessons-16-to-23-Data-Types/assignment-11/solution.cpp": "الحل — حل حلوة ويها خدعة",
+    "Week-03-Lessons-16-to-23-Data-Types/assignment-12/solution.cpp": "الحل — حل فيه فكرة",
+    "Week-04-Lessons-24-to-29-Operators/assignment-02/solution.cpp": "الحل — حل مثال حلو",
+    "Week-04-Lessons-24-to-29-Operators/assignment-03/solution.cpp": "الحل — حل حلوة",
+    "Week-04-Lessons-24-to-29-Operators/assignment-04/solution.cpp": "الحل — حل فكرة حلوة",
+    "Week-04-Lessons-24-to-29-Operators/assignment-05/solution.cpp": "الحل — حل فكرة",
+    "Week-05-Lessons-30-to-37-Control-Flow/Lessons-30-to-35-Conditions/assignment-02/solution.cpp": "الحل — حل كلو مع بعضه دون عمل كل واحد لوحده",
+    "Week-05-Lessons-30-to-37-Control-Flow/Lessons-30-to-35-Conditions/assignment-04/solution.cpp": "الحل — حل بطريقتين",
+    "Week-05-Lessons-30-to-37-Control-Flow/Lessons-30-to-35-Conditions/assignment-05/solution.cpp": "الحل — حل حلوة",
+    "Week-05-Lessons-30-to-37-Control-Flow/Lessons-30-to-35-Conditions/assignment-06/solution-1.cpp": "الحل (1): بكرة بسيطة ترتيب فقط",
+    "Week-05-Lessons-30-to-37-Control-Flow/Lessons-30-to-35-Conditions/assignment-06/solution-2.cpp": "الحل (2): حل تاني حذف الاقواس والترتيب فقط",
+    "Week-05-Lessons-30-to-37-Control-Flow/Lessons-30-to-35-Conditions/assignment-07/solution-1.cpp": "الحل (1): حل عن طريق ال for واسهل",
+    "Week-05-Lessons-30-to-37-Control-Flow/Lessons-30-to-35-Conditions/assignment-07/solution-2.cpp": "الحل (2): حل عن طريق ال array واسهل",
+    "Week-05-Lessons-30-to-37-Control-Flow/Lessons-30-to-35-Conditions/assignment-07/solution-3.cpp": "الحل (3): فكرة حلوة وهناك طرق ايضا لحلها عن طريق loop",
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings/assignment-05/solution-1.cpp": "الحل (1): حل اخر احترافي شوية",
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings/assignment-05/solution-2.cpp": "الحل (2)",
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings/assignment-09/solution.cpp": "الحل — حل وفي كذا طريقة حلوه في الكود",
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings/assignment-10/solution.cpp": "الحل — حل تكليف حلو",
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings/assignment-11/solution.cpp": "الحل — حل فكرته حلوة وجديدة",
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings/assignment-12/solution.cpp": "الحل — حل حلوة بطريقتين",
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings/assignment-13/solution-1.cpp": "الحل (1): حل بكذا طريقة وباستخدام مكتبة اخرا",
+    "Week-06-Lessons-38-to-46-Arrays-And-Strings/assignment-13/solution-2.cpp": "الحل (2): حل تاني في ملحوظة بسيطة كدا"
+  }
+}

@@ -1,6 +1,6 @@
 # Week 06 — Lessons 38 To 46 (Arrays & Strings)
 
-> **الأسبوع السادس — الدروس 38 إلى 46 (المصفوفات والنصوص)** — [العودة لفهرس C++](../README.md)
+> **الأسبوع السادس — الدروس 38 إلى 46 — المصفوفات والنصوص** — [العودة لفهرس C++](../README.md)
 
 ---
 
@@ -461,7 +461,7 @@ int main() {
 
 ![التكليف 10](./assignment-10/question.png)
 
-**الحل — حل  تكليف حلو** — [`solution.cpp`](./assignment-10/solution.cpp)
+**الحل — حل تكليف حلو** — [`solution.cpp`](./assignment-10/solution.cpp)
 
 ```cpp
 #include <array>
@@ -506,7 +506,7 @@ int main()
 
 ![التكليف 11](./assignment-11/question.png)
 
-**الحل — حل   فكرته حلوة  وجديدة** — [`solution.cpp`](./assignment-11/solution.cpp)
+**الحل — حل فكرته حلوة وجديدة** — [`solution.cpp`](./assignment-11/solution.cpp)
 
 ```cpp
 #include <array>
