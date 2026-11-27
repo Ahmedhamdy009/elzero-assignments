@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 02</title>
+</head>
+<body>
+
+<form action="" method="GET">
+
+    <!-- Token -->
+    <input 
+        type="hidden" 
+        name="token" 
+        value="b92f1fc2fce391ad7af633723afd3055"
+    >
+
+    <!-- Email -->
+    <div>
+        <label for="email">Email</label>
+        <input 
+            type="email" 
+            id="email" 
+            name="email"
+            value="@o.com"
+            readonly
+        >
+    </div>
+
+    <br>
+
+    <!-- Username -->
+    <div>
+        <label for="username">Username</label>
+        <input 
+            type="text" 
+            id="username" 
+            name="username"
+            required
+            minlength="5"
+            maxlength="20"
+            autofocus
+        >
+    </div>
+
+    <br>
+
+    <!-- Skills -->
+    <div>
+        <p>Skills</p>
+
+        <input type="checkbox" id="skill1" name="skills" value="Problem Solving" checked>
+        <label for="skill1">Problem Solving</label><br>
+
+        <input type="checkbox" id="skill2" name="skills" value="Logical Thinking">
+        <label for="skill2">Logical Thinking</label><br>
+
+        <input type="checkbox" id="skill3" name="skills" value="Advanced Search">
+        <label for="skill3">Advanced Search</label><br>
+
+        <input type="checkbox" id="skill4" name="skills" value="Analysis">
+        <label for="skill4">Analysis</label><br>
+
+        <input type="checkbox" id="skill5" name="skills" value="Planning">
+        <label for="skill5">Planning</label>
+    </div>
+
+    <br>
+
+    <!-- Job -->
+    <div>
+        <p>Job</p>
+
+        <input type="radio" id="job1" name="job" value="Front-End Developer" checked>
+        <label for="job1">Front-End Developer</label><br>
+
+        <input type="radio" id="job2" name="job" value="Back-End Developer">
+        <label for="job2">Back-End Developer</label><br>
+
+        <input type="radio" id="job3" name="job" value="Business Analyst">
+        <label for="job3">Business Analyst</label><br>
+
+        <input type="radio" id="job4" name="job" value="Project Manager">
+        <label for="job4">Project Manager</label><br>
+
+        <input type="radio" id="job5" name="job" value="Scrum Master">
+        <label for="job5">Scrum Master</label>
+    </div>
+
+    <br>
+
+    <!-- Buttons -->
+    <button type="reset">Empty</button>
+    <button type="submit">Send</button>
+
+</form>
+
+</body>
+</html>

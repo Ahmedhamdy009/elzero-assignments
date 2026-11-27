@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+  int a,b,c;
+  // Write Your One Line Code Here
+
+  // Do Not Edit Below
+  a = 10, b = 20, c = 70;
+  cout << "Sum Of All Number Is: " << a + b + c;
+  return 0;
+}

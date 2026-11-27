@@ -1,0 +1,22 @@
+✔️ **HTML Elements (Valid):**
+
+* Header
+* Nav
+* Main
+* Aside
+* Figure
+* Footer
+* FigCaption
+* Section
+* Ruby
+* Data
+* Article
+
+---
+
+❌ **Not HTML Elements:**
+
+* Picture
+* Command
+* Install
+* Text

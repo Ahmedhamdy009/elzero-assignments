@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Task</title>
+</head>
+<body>
+
+<form action="test.py" method="get">
+
+  <!-- Username -->
+  <label>Username</label><br>
+  <input type="text" name="username" placeholder="Enter your username" required><br>
+  <hr>
+
+  <!-- Password -->
+  <label>Password</label><br>
+  <input type="password" name="password" placeholder="Enter your password"><br>
+  <hr>
+
+  <!-- Mobile -->
+  <label>Mobile</label><br>
+  <input type="tel" name="mobile" placeholder="+201234567890"
+         pattern="\+20[0-9]{9}"><br>
+  <hr>
+
+  <!-- Email -->
+  <label>Email</label><br>
+  <input type="email" name="email" placeholder="Enter your email" required><br>
+  <hr>
+
+  <!-- Subject -->
+  <label>Subject</label><br>
+  <input type="text" name="subject" placeholder="Write subject"><br>
+  <hr>
+
+  <!-- Hidden -->
+  <input type="hidden" name="hiddenField" value="12345">
+
+  <!-- Buttons -->
+  <input type="reset" value="Empty Form">
+  <input type="submit" value="Send Data">
+
+</form>
+
+</body>
+</html>
