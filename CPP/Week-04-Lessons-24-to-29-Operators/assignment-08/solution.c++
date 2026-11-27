@@ -28,12 +28,14 @@ void PrintNumberDoWhileLoop()
     {
         cout << Number << endl;
         Number++;
-    } while (Number <= 0);
+    } while (Number <= 10);
 }
 int main()
 {
-    
+    cout << "For Loop :" << endl;
     PrintNumberForLoop();
+    cout << "While Loop :" << endl;
     PrintNumberWhileLoop();
+    cout << "Do While Loop :" << endl;
     PrintNumberDoWhileLoop();
 }
