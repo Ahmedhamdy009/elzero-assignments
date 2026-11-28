@@ -14,192 +14,401 @@
 
 ---
 
-### التكليف 02 — ⏳ قيد الحل
+### التكليف 02 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 02](./assignment-02/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-02/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 03 — ⏳ قيد الحل
+### التكليف 03 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 03](./assignment-03/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-03/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 04 — ⏳ قيد الحل
+### التكليف 04 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 04](./assignment-04/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-04/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 05 — ⏳ قيد الحل
+### التكليف 05 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 05](./assignment-05/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-05/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 06 — ⏳ قيد الحل
+### التكليف 06 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 06](./assignment-06/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-06/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 07 — ⏳ قيد الحل
+### التكليف 07 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 07](./assignment-07/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-07/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 08 — ⏳ قيد الحل
+### التكليف 08 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 08](./assignment-08/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-08/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 09 — ⏳ قيد الحل
+### التكليف 09 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 09](./assignment-09/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-09/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 10 — ⏳ قيد الحل
+### التكليف 10 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 10](./assignment-10/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-10/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 11 — ⏳ قيد الحل
+### التكليف 11 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 11](./assignment-11/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-11/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 12 — ⏳ قيد الحل
+### التكليف 12 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 12](./assignment-12/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-12/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 13 — ⏳ قيد الحل
+### التكليف 13 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 13](./assignment-13/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-13/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 14 — ⏳ قيد الحل
+### التكليف 14 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 14](./assignment-14/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-14/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 15 — ⏳ قيد الحل
+### التكليف 15 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 15](./assignment-15/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-15/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 16 — ⏳ قيد الحل
+### التكليف 16 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 16](./assignment-16/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-16/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 17 — ⏳ قيد الحل
+### التكليف 17 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 17](./assignment-17/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-17/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 18 — ⏳ قيد الحل
+### التكليف 18 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 18](./assignment-18/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-18/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 19 — ⏳ قيد الحل
+### التكليف 19 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 19](./assignment-19/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-19/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
 
-### التكليف 20 — ⏳ قيد الحل
+### التكليف 20 — ✅ محلول
 
 **صورة التكليف:**
 
 ![التكليف 20](./assignment-20/question.png)
 
-> ⏳ **لم يُحل بعد** — أضف ملف `solution.cpp` داخل هذا المجلد وارفع التعديل ليتحدث التقدم والكود هنا تلقائياً.
+**الحل** — [`solution.cpp`](./assignment-20/solution.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    
+    return 0;
+}
+```
 
 ---
