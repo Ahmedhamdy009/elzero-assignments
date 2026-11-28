@@ -23,12 +23,44 @@
 **الحل** — [`solution.cpp`](./assignment-02/solution.cpp)
 
 ```cpp
+/*
+التكليف 02
+
+لديك الكود الخاص بحلقة For. قم بالتعديل عليه كما تريد، ما عدا سطر for.
+المطلوب طباعة الأرقام من 2 إلى 8.
+
+الكود المعطى:
+for (;;) // <= Do Not Edit This Line
+{
+    cout << index << "\n"; // From 2 To 10
+}
+
+الناتج المطلوب:
+2
+3
+4
+5
+6
+7
+8
+*/
+
 #include <iostream>
 using namespace std;
 
 int main()
 {
-    
+
+    int i = 2;
+    for (;;)
+    {
+        cout << i << "\n";
+        i++;
+        if (i > 8)
+        {
+            break;
+        }
+    }
     return 0;
 }
 ```
@@ -44,12 +76,42 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-03/solution.cpp)
 
 ```cpp
+/*
+التكليف 03
+
+اكتب برنامجًا يقبل رقمين من المستخدم، واعتبرهما بداية ونهاية Range.
+اطبع الأرقام الفردية الواقعة بين الرقمين فقط، ولا تطبع الرقمين نفسيهما.
+إذا كان الرقم الأول أكبر من الثاني، اعكس ترتيب البداية والنهاية واطبع الأرقام تصاعديًا.
+لا تطبع الأرقام الزوجية.
+
+الأمثلة:
+Number One: 1, Number Two: 9  ->  3, 5, 7
+Number One: 2, Number Two: 15 ->  3, 5, 7, 9, 11, 13
+Number One: 8, Number Two: 2  ->  3, 5, 7
+*/
+
 #include <iostream>
 using namespace std;
 
 int main()
 {
-    
+    int NumberOne, NumberTwo;
+    cin >> NumberOne >> NumberTwo;
+    if (NumberOne > NumberTwo)
+    {
+        int Temp = NumberOne;
+        NumberOne = NumberTwo;
+        NumberTwo = Temp;
+    }
+
+    for (int i = NumberOne + 1; i < NumberTwo; i++)
+    {
+        if (i % 2 != 0)
+        {
+            cout << i << endl;
+        }
+    }
+
     return 0;
 }
 ```
@@ -65,12 +127,55 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-04/solution.cpp)
 
 ```cpp
+/*
+التكليف 04
+
+استخدم حلقة For مرة وحلقة While مرة أخرى لطباعة القيم التالية،
+كل قيمة في سطر منفصل:
+0
+2
+4
+6
+8
+14
+16
+18
+*/
+
 #include <iostream>
 using namespace std;
 
+void PrintUsingForLoop()
+{
+    for (int i = 0; i < 20; i++)
+    {
+        if (i % 2 == 0 && i != 10 && i != 12)
+        {
+            cout << i << endl;
+        }
+    }
+}
+
+void PrintUsingWhileLoop()
+{
+    int j = 0;
+
+    while (j < 20)
+    {
+        if (j % 2 == 0 && j != 10 && j != 12)
+        {
+            cout << j << endl;
+        }
+        j++;
+    }
+}
+
 int main()
 {
-    
+    PrintUsingForLoop();
+    cout << endl;
+    PrintUsingWhileLoop();
+
     return 0;
 }
 ```
@@ -86,12 +191,61 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-05/solution.cpp)
 
 ```cpp
+/*
+التكليف 05
+
+استخدم حلقة For مرة وحلقة While مرة أخرى لطباعة القيم التالية،
+كل قيمة في سطر منفصل:
+0
+3
+6
+9
+12
+15
+18
+21
+24
+27
+*/
+
 #include <iostream>
 using namespace std;
 
+void PrintUsingForLoop()
+{
+    for (int i = 0; i < 28; i++)
+    {
+        if (i % 3 == 0)
+        {
+            cout << i << endl;
+        }
+    }
+}
+
+void PrintUsingWhileLoop()
+{
+    int j = 0;
+
+    while (j < 28)
+    {
+        if (j % 3 == 0)
+        {
+            cout << j << endl;
+        }
+        j++;
+    }
+}
+
 int main()
 {
-    
+    cout << "For Loop :";
+    PrintUsingForLoop();
+    cout << endl;
+
+    cout << "While Loop :";
+    cout << endl;
+    PrintUsingWhileLoop();
+
     return 0;
 }
 ```
@@ -107,12 +261,59 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-06/solution.cpp)
 
 ```cpp
+/*
+التكليف 06
+
+استخدم حلقة For مرة وحلقة While مرة أخرى لطباعة القيم التالية،
+كل قيمة في سطر منفصل:
+10
+100
+10000
+100000000
+*/
+
 #include <iostream>
 using namespace std;
 
+void PrintUsingForLoop()
+{
+    long long number = 10;
+
+    for (int i = 0; i < 4; i++)
+    {
+        cout << number << endl;
+
+        if (i < 3)
+        {
+            number *= number;
+        }
+    }
+}
+
+void PrintUsingWhileLoop()
+{
+    long long number = 10;
+    int count = 0;
+
+    while (count < 4)
+    {
+        cout << number << endl;
+
+        if (count < 3)
+        {
+            number *= number;
+        }
+
+        count++;
+    }
+}
+
 int main()
 {
-    
+    PrintUsingForLoop();
+    cout << endl;
+    PrintUsingWhileLoop();
+
     return 0;
 }
 ```
@@ -128,6 +329,20 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-07/solution.cpp)
 
 ```cpp
+/*
+التكليف 07
+
+استخدم حلقة For مرة وحلقة While مرة أخرى لطباعة القيم التالية،
+كل قيمة في سطر منفصل:
+2
+4
+8
+16
+32
+64
+128
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -149,6 +364,19 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-08/solution.cpp)
 
 ```cpp
+/*
+التكليف 08
+
+استخدم حلقة For مرة وحلقة While مرة أخرى لطباعة القيم التالية،
+كل قيمة في سطر منفصل:
+2
+6
+14
+30
+62
+126
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -170,6 +398,20 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-09/solution.cpp)
 
 ```cpp
+/*
+التكليف 09
+
+لدينا مصفوفة أسماء أصدقاء. استخدم حلقة For مرة وحلقة While مرة أخرى
+لطباعة العنصر الثاني والعنصر الثالث فقط.
+
+المصفوفة:
+{"Ahmed", "Mohamed", "Sayed", "Gamal"}
+
+الناتج المطلوب:
+"Mohamed"
+"Sayed"
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -191,6 +433,21 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-10/solution.cpp)
 
 ```cpp
+/*
+التكليف 10
+
+لدينا مصفوفة أسماء أصدقاء. استخدم حلقة For مرة وحلقة While مرة أخرى
+لطباعة الأسماء التي تبدأ بحرف A كبير فقط.
+
+المصفوفة:
+{"Ahmed", "Mohamed", "ameer", "Ashraf", "Amany"}
+
+الناتج المطلوب:
+"Ahmed"
+"Ashraf"
+"Amany"
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -212,6 +469,22 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-11/solution.cpp)
 
 ```cpp
+/*
+التكليف 11
+
+لدينا مصفوفة أسماء أصدقاء. استخدم Loop لطباعة كل اسم بالشكل الموضح.
+يمكن أن تتغير عناصر المصفوفة، لذلك اطبعها برمجيًا.
+
+المصفوفة:
+{"Ahmed", "Osama", "Ameer"}
+
+شكل الناتج لكل اسم:
+= Ahmed =
+================
+== A, h, m, e, d ==
+================
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -233,6 +506,22 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-12/solution.cpp)
 
 ```cpp
+/*
+التكليف 12
+
+افحص عناصر المصفوفة باستخدام Loop. اطبع الرقم الحالي فقط إذا كان
+مجموعه مع نفسه يساوي الرقم الذي يليه في المصفوفة؛ وإلا فلا تطبعه.
+
+المصفوفة:
+{10, 20, 14, 28, 40, 80, 15, 30}
+
+الناتج المطلوب:
+10
+14
+40
+15
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -254,6 +543,32 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-13/solution.cpp)
 
 ```cpp
+/*
+التكليف 13
+
+اطبع القيم التالية باستخدام Loop، ثم اطبعها مرة أخرى من دون الأرقام الزوجية.
+كل قيمة في سطر منفصل.
+
+الناتج الأول:
+30
+27
+24
+21
+18
+15
+12
+9
+6
+3
+
+الناتج الثاني من دون الأرقام الزوجية:
+27
+21
+15
+9
+3
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -275,6 +590,29 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-14/solution.cpp)
 
 ```cpp
+/*
+التكليف 14
+
+لديك المتغير num وقيمته 2. لا تعدّل الشرط الموجود داخل while.
+اكتب الكود داخل الحلقة لطباعة الأرقام بنفس النمط المطلوب.
+
+الكود المعطى:
+int num = 2;
+while (num < 520) {
+    // Your Code Here
+}
+
+الناتج المطلوب:
+1
+4
+10
+22
+46
+94
+190
+382
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -296,6 +634,25 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-15/solution.cpp)
 
 ```cpp
+/*
+التكليف 15
+
+لديك المتغيران help_num و nums. استخدم Loop لطباعة كل رقم في nums
+مجموعًا مع الرقم المقابل له من الجهة الأخرى: الأول مع الأخير، والثاني
+مع ما قبله من النهاية، وهكذا. لا تستخدم أرقامًا ثابتة؛ استخدم المتغيرات.
+
+القيم:
+int help_num = 4;
+int nums[] = {2, 4, 5, 6, 10};
+
+الناتج المطلوب:
+"2 + 10 = 12"
+"4 + 6 = 10"
+"5 + 5 = 10"
+"6 + 4 = 10"
+"10 + 2 = 12"
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -317,6 +674,23 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-16/solution.cpp)
 
 ```cpp
+/*
+التكليف 16
+
+لديك المتغيران index و jump. اكتب الكود داخل الحلقة فقط، ولا تستخدم
+أرقامًا ثابتة. استخدم قيم المتغيرات لطباعة الأرقام كما في المثال.
+
+القيم:
+int index = 10;
+int jump = 2;
+
+الناتج المطلوب:
+10
+8
+6
+4
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -338,6 +712,38 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-17/solution.cpp)
 
 ```cpp
+/*
+التكليف 17
+
+استخدم Loop لطباعة القيم بالشكل الموضح. الأرقام الأقل من 10 يسبقها
+صفران، والأرقام من 10 إلى 20 يسبقها صفر واحد.
+
+الناتج المطلوب:
+001
+002
+003
+004
+005
+006
+007
+008
+009
+010
+011
+012
+013
+014
+015
+016
+017
+018
+019
+020
+100
+101
+102
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -359,6 +765,31 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-18/solution.cpp)
 
 ```cpp
+/*
+التكليف 18
+
+لديك حلقة For. لا تعدّل سطر for. عدّل أو أضف الكود داخل جسم الحلقة
+ليظهر الناتج المطلوب.
+
+سطر الحلقة:
+for (int i = 0; i <= 1000; i += 100) // Do Not Edit This Line
+{
+    // Edit What You Need And Add Your Code
+    cout << i << "\n";
+}
+
+الناتج المطلوب:
+100
+200
+300
+400
+500
+600
+700
+800
+900
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -380,6 +811,32 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-19/solution.cpp)
 
 ```cpp
+/*
+التكليف 19
+
+استخدم Loop لطباعة القيم التالية، كل قيمة في سطر منفصل:
+100
+200
+200
+300
+300
+400
+400
+500
+500
+600
+600
+700
+700
+800
+800
+900
+900
+1000
+1000
+1100
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -401,6 +858,21 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-20/solution.cpp)
 
 ```cpp
+/*
+التكليف 20
+
+لديك مصفوفة أسماء. استخدم Loop لطباعة الأسماء التي تتكون من 5 حروف فقط.
+
+المصفوفة:
+{"Osama", "Ahmed", "Mahmoud", "Hagar", "Eman", "Salwa"}
+
+الناتج المطلوب:
+"Osama"
+"Ahmed"
+"Hagar"
+"Salwa"
+*/
+
 #include <iostream>
 using namespace std;
 

@@ -13,6 +13,20 @@
 **الحل** — [`solution.cpp`](./assignment-01/solution.cpp)
 
 ```cpp
+/*
+التكليف 01
+
+اكتب Function اسمها calcSpecial تستقبل عددين صحيحين (Two Parameters):
+- إذا كان الرقمان متساويين، اجمعهما.
+- إذا كان الأول أكبر من الثاني، اطرح الثاني من الأول.
+- إذا كان الأول أصغر من الثاني، اطرح الأول من الثاني.
+
+الاختبارات والناتج:
+calcSpecial(40, 40)  -> 80
+calcSpecial(200, 50) -> 150
+calcSpecial(100, 300) -> 200
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -34,6 +48,19 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-02/solution.cpp)
 
 ```cpp
+/*
+التكليف 02
+
+اكتب Function اسمها money تستقبل المرتب (Float) وعدد الأيام (Integer).
+احسب المبلغ اليومي المتاح بعد استبعاد أيام الإجازة من أيام العمل.
+كل أسبوع فيه يومان إجازة، ولا تُحسب الإجازات ضمن أيام الصرف.
+مثال: 21 يومًا = 3 أسابيع، أي 6 أيام إجازة و15 يوم عمل.
+
+الاختبارات والناتج:
+money(2015, 21) -> 134.333
+money(4500, 40) -> 150
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -55,6 +82,25 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-03/solution.cpp)
 
 ```cpp
+/*
+التكليف 03
+
+لديك Functions للعمليات الحسابية البسيطة، لكن استدعاءها في main
+يحدث قبل تعريفها. أصلح المشكلة من دون تغيير مكان الـ Functions،
+ولا تعدّل أي شيء أسفل التعليق:
+    // Do Not Edit Code Below This Line
+
+الاستدعاءات والناتج المطلوب:
+plusnums(50, 60)  -> 110
+minusnums(150, 50) -> 100
+divnums(100, 5)   -> 20
+
+التعريفات الموجودة أسفل main:
+plusnums: تعيد مجموع الرقمين.
+minusnums: تعيد طرح الثاني من الأول.
+divnums: تعيد قسمة الأول على الثاني.
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -76,6 +122,19 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-04/solution.cpp)
 
 ```cpp
+/*
+التكليف 04
+
+أنشئ Function اسمها calculation تستقبل ثلاثة أرقام وتعيد مجموعها.
+لا تعدّل كود التشغيل الموجود في main؛ اجعل الاستدعاءات الثلاثة تعمل
+بالقيم الافتراضية المناسبة عند حذف وسيط أو أكثر.
+
+الاختبارات والناتج:
+calculation(50, 100, 150) -> 300
+calculation(100, 50)      -> 300
+calculation(100)          -> 300
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -97,6 +156,18 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-05/solution.cpp)
 
 ```cpp
+/*
+التكليف 05
+
+أنشئ Function باسم thepower تستقبل رقمين:
+الأول هو Base والثاني هو Power أو Exponent.
+أعد ناتج رفع الأساس للقوة مباشرة، ونفّذ المطلوب بالطريقتين الموضحتين
+في الدرس.
+
+الاختبار:
+thepower(2, 5) -> 32
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -118,6 +189,18 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-06/solution.cpp)
 
 ```cpp
+/*
+التكليف 06
+
+أنشئ Function باسم swapping تستقبل كلمة وتبدّل حالة الحروف:
+الحرف Capital يتحول إلى Small، والحرف Small يتحول إلى Capital.
+إذا احتوت الكلمة على الحرف H فاتركه كما هو ولا تبدّله.
+
+الاختبار:
+swapping("hero Of THe PROgramming")
+الناتج: "hERO oF THe proGRAMMING"
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -139,6 +222,18 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-07/solution.cpp)
 
 ```cpp
+/*
+التكليف 07
+
+أنشئ Function باسم beforeresult تستقبل رقمين:
+الأول هو الرقم الأساسي، والثاني هو عدد الأرقام الكاملة السابقة له.
+اجمع الرقم الأساسي مع الأرقام التي تسبقه بعدد يحدده الوسيط الثاني.
+
+الاختبارات والناتج:
+beforeresult(10, 5) -> 10 + 9 + 8 + 7 + 6 + 5 = 45
+beforeresult(15, 3) -> 15 + 14 + 13 + 12 = 54
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -160,6 +255,20 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-08/solution.cpp)
 
 ```cpp
+/*
+التكليف 08
+
+أنشئ Function تستقبل Array من الأرقام وعدد عناصرها.
+اجمع الأرقام الزوجية وخزّن مجموعها في الناتج الأول.
+اضرب الأرقام الفردية وخزّن حاصل ضربها في الناتج الثاني.
+اجمع الناتجين وأعد القيمة النهائية.
+
+المصفوفة:
+{10, 20, 3, 30, 5, 7, 40}
+مجموع الزوجية = 100، وحاصل ضرب الفردية = 105.
+الناتج النهائي المطلوب: 205
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -181,6 +290,19 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-09/solution.cpp)
 
 ```cpp
+/*
+التكليف 09
+
+أنشئ Function تستقبل ثلاثة Parameters:
+Array الأرقام، وعدد عناصرها، والرقم الذي يجب استثناؤه.
+اجمع كل عناصر المصفوفة ما عدا العناصر التي تساوي الرقم المستثنى.
+
+المصفوفة:
+{13, 20, 3, 30, 5, 7, 40, 13}
+الرقم المستثنى: 13
+الناتج المطلوب: 105
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -202,6 +324,17 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-10/solution.cpp)
 
 ```cpp
+/*
+التكليف 10
+
+أنشئ Function باسم minpositive تستقبل Array Of Numbers وعدد عناصرها.
+أعد أصغر رقم موجب موجود في المصفوفة.
+
+المصفوفة:
+{-10, -20, 15, 100, 10, 5, -50, 0}
+الناتج المطلوب: 5
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -223,6 +356,18 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-11/solution.cpp)
 
 ```cpp
+/*
+التكليف 11
+
+أنشئ Function باسم firstnegative تستقبل Array Of Numbers وعدد عناصرها.
+أعد أكبر رقم سالب، أي الرقم السالب الأقرب إلى الصفر.
+لا تغيّر عنصرًا في المصفوفة.
+
+المصفوفة:
+{-10, -20, 15, 100, 10, 5, -50, 0, -5, -10}
+الناتج المطلوب: -5
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -244,6 +389,20 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-12/solution.cpp)
 
 ```cpp
+/*
+التكليف 12
+
+أنشئ Function باسم createurl تستقبل:
+1) البروتوكول، 2) اسم الموقع، 3) الدومين،
+4) قيمة اختيارية تحدد إضافة www أم لا.
+كوّن الرابط بنفس الشكل الموضح. إذا لم يُمرر الوسيط الرابع، أضف www.
+
+الاختبارات والناتج:
+createurl("https", "elzero", "org")       -> https://www.elzero.org
+createurl("https", "google", "com", false) -> https://google.com
+createurl("http", "learn", "net")          -> http://www.learn.net
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -265,6 +424,19 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-13/solution.cpp)
 
 ```cpp
+/*
+التكليف 13
+
+أنشئ Function باسم greeting تستقبل اسم الشخص ونوعه.
+اكتب Mr قبل الاسم إذا كان Male، وMiss إذا كان Female.
+إذا لم يُكتب النوع، اطبع الاسم من دون Title.
+
+الاختبارات والناتج:
+greeting("Osama", "Male")   -> Hello Mr Osama
+greeting("Eman", "Female") -> Hello Miss Eman
+greeting("Sameh")           -> Hello Sameh
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -286,6 +458,25 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-14/solution.cpp)
 
 ```cpp
+/*
+التكليف 14
+
+أنشئ Function باسم calculate تستقبل رقمين ونوع العملية الحسابية.
+العمليات المتاحة: الجمع add، الطرح subtract، والضرب multiply.
+يمكن كتابة الاسم كاملًا أو أول حرف فقط.
+إذا لم تُكتب العملية، نفّذ الجمع افتراضيًا.
+إذا كانت العملية غير صحيحة، أعد 0.
+
+الاختبارات والناتج:
+calculate(10, 20)               -> 30
+calculate(10, 20, "a")           -> 30
+calculate(10, 20, "s")           -> -10
+calculate(10, 20, "subtract")    -> -10
+calculate(10, 20, "multiply")   -> 200
+calculate(10, 20, "m")           -> 200
+calculate(10, 20, "Invalid")    -> 0
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -307,6 +498,17 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-15/solution.cpp)
 
 ```cpp
+/*
+التكليف 15
+
+أنشئ Function تستقبل Array رواتب يومية وعدد عناصرها،
+وتعيد متوسط الراتب اليومي.
+
+المصفوفة:
+{10, 20, 15, 25, 30, 35}
+الناتج المطلوب: 22.5
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -328,6 +530,22 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-16/solution.cpp)
 
 ```cpp
+/*
+التكليف 16
+
+أنشئ Function باسم books تستقبل أربعة Parameters:
+عدد الكتب الصغيرة (تحتاج مساحتين لكل كتاب)،
+وعدد الكتب المتوسطة (تحتاج 4 مساحات لكل كتاب)،
+وعدد الكتب الكبيرة (تحتاج 6 مساحات لكل كتاب)،
+وعدد الرفوف. كل رف يحتوي على 20 مساحة.
+وزّع الكتب على الرفوف وأعد المساحات المتبقية.
+إذا كانت المساحة المطلوبة أكبر من المساحة المتاحة، أعد 0.
+
+الاختبارات والناتج:
+books(10, 4, 3, 4) -> 26
+books(10, 4, 3, 2) -> 0
+*/
+
 #include <iostream>
 using namespace std;
 
@@ -349,6 +567,19 @@ int main()
 **الحل** — [`solution.cpp`](./assignment-17/solution.cpp)
 
 ```cpp
+/*
+التكليف 17
+
+أنشئ Function باسم pricing تستقبل أربعة Parameters:
+عدد الهواتف المباعة، عدد الهواتف المستعملة من الإجمالي،
+سعر الهاتف الجديد، ونسبة الضريبة المئوية.
+سعر الهاتف المستعمل أقل من الجديد بمقدار 200.
+احسب مكسب الشركة الكلي بعد دفع الضريبة.
+
+الاختبار:
+pricing(50, 10, 800, 20) -> 30400
+*/
+
 #include <iostream>
 using namespace std;
 
