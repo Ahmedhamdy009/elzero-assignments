@@ -485,27 +485,23 @@ using namespace std;
 
 void PrintUsingForLoop()
 {
-    string name[4] = {"Ahmed", "Mohamed", "Sayed", "Gamal" };
+    string names[4] = {"Ahmed", "Mohamed", "Sayed", "Gamal"};
 
-    for (int i = 1; i < 6; i++)
+    for (int i = 1; i <= 2; i++)
     {
-        cout << number << endl;
-
-        number += number + 2;
+        cout << names[i] << endl;
     }
 }
 
 void PrintUsingWhileLoop()
 {
-    long long number = 2;
+    string names[4] = {"Ahmed", "Mohamed", "Sayed", "Gamal"};
     int count = 0;
 
-    while (count < 6)
+    while (count <=2)
     {
         cout << number << endl;
-
-        number += number + 2;
-        count++;
+        i++;
     }
 }
 
