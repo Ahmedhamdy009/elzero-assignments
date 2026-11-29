@@ -15,8 +15,40 @@
 #include <iostream>
 using namespace std;
 
+void PrintUsingForLoop()
+{
+    long long number = 2;
+
+    for (int i = 0; i < 7; i++)
+    {
+        cout << number << endl;
+
+        number += number;
+        // number *= 2;
+    }
+}
+
+void PrintUsingWhileLoop()
+{
+    long long number = 2;
+    int count = 0;
+
+    while (count < 7)
+    {
+        cout << number << endl;
+
+        number += number;
+        // number *= number;
+
+        count++;
+    }
+}
+
 int main()
 {
-    
+    PrintUsingForLoop();
+    cout << endl;
+    PrintUsingWhileLoop();
+
     return 0;
 }
