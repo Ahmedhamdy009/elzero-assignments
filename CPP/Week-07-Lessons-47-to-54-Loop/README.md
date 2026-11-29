@@ -496,11 +496,11 @@ void PrintUsingForLoop()
 void PrintUsingWhileLoop()
 {
     string names[4] = {"Ahmed", "Mohamed", "Sayed", "Gamal"};
-    int count = 0;
+    int i = 1;
 
-    while (count <=2)
+    while (names <=2)
     {
-        cout << number << endl;
+        cout << names[i] << endl;
         i++;
     }
 }
