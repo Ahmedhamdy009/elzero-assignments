@@ -30,7 +30,7 @@ void PrintUsingWhileLoop()
     string names[4] = {"Ahmed", "Mohamed", "Sayed", "Gamal"};
     int i = 1;
 
-    while (names <=2)
+    while (i <= 2)
     {
         cout << names[i] << endl;
         i++;
