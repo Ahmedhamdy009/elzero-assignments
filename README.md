@@ -24,6 +24,7 @@ elzero-assignments/
 │   ├── Week-02-Lessons-15-to-27/
 │   └── Week-03-Lessons-28-to-37/
 └── CPP/
+    ├── .vscode/
     ├── Week-01-Lessons-01-to-08-Intro-Syntax-Comments/
     ├── Week-02-Lessons-09-to-15-Variables/
     ├── Week-03-Lessons-16-to-23-Data-Types/
