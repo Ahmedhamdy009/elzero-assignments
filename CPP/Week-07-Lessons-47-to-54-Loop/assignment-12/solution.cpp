@@ -19,6 +19,16 @@ using namespace std;
 
 int main()
 {
-    
+    int numbers[] = {10, 20, 14, 28, 40, 80, 15, 30};
+    int size = sizeof(numbers) / sizeof(numbers[0]);
+
+    for (int i = 0; i < size - 1; i++)
+    {
+        if (numbers[i] + numbers[i] == numbers[i + 1])
+        {
+            cout << numbers[i] << endl;
+        }
+    }
+
     return 0;
 }
