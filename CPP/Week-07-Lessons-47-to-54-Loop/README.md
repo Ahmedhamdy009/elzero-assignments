@@ -1097,7 +1097,7 @@ int main()
 سطر الحلقة:
 for (int i = 0; i <= 1000; i += 100) // Do Not Edit This Line
 {
-    // Edit What You Need And Add Your Code
+     Edit What You Need And Add Your Code
     cout << i << "\n";
 }
 
@@ -1118,7 +1118,14 @@ using namespace std;
 
 int main()
 {
-    
+    for (int i = 0; i <= 1000; i += 100) // Do Not Edit This Line
+    {
+        if (i > 0 && i < 1000)
+        {
+            cout << i << "\n";
+        }
+    }
+
     return 0;
 }
 ```
