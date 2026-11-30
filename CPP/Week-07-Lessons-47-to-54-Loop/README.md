@@ -731,9 +731,31 @@ int main()
 #include <iostream>
 using namespace std;
 
+void printAll()
+{
+    for (int number = 30; number >= 3; number -= 3)
+    {
+        cout << number << endl;
+    }
+}
+
+void printOdd()
+{
+    for (int number = 30; number >= 3; number -= 3)
+    {
+        if (number % 2 != 0)
+        {
+            cout << number << endl;
+        }
+    }
+}
+
 int main()
 {
-    
+    printAll();
+    cout << endl;
+    printOdd();
+
     return 0;
 }
 ```
@@ -758,7 +780,7 @@ int main()
 الكود المعطى:
 int num = 2;
 while (num < 520) {
-    // Your Code Here
+     Your Code Here
 }
 
 الناتج المطلوب:
@@ -777,7 +799,11 @@ using namespace std;
 
 int main()
 {
-    
+    int num = 2;
+    while (num < 520)
+    {
+        
+    }
     return 0;
 }
 ```

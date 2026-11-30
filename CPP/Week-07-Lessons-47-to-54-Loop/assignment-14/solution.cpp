@@ -7,7 +7,7 @@
 الكود المعطى:
 int num = 2;
 while (num < 520) {
-    // Your Code Here
+     Your Code Here
 }
 
 الناتج المطلوب:
@@ -26,6 +26,10 @@ using namespace std;
 
 int main()
 {
-    
+    int num = 2;
+    while (num < 520)
+    {
+        
+    }
     return 0;
 }
