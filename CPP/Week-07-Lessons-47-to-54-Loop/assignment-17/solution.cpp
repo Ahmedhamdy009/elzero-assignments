@@ -35,6 +35,26 @@ using namespace std;
 
 int main()
 {
-    
+    cout << "For" << endl;
+
+    for (int number = 1; number <= 20; number++)
+    {
+        if (number < 10)
+        {
+            cout << "00";
+        }
+        else
+        {
+            cout << "0";
+        }
+
+        cout << number << endl;
+    }
+
+    for (int number = 100; number <= 102; number++)
+    {
+        cout << number << endl;
+    }
+
     return 0;
 }

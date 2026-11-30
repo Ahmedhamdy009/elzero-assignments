@@ -912,7 +912,107 @@ int main()
 
 ![التكليف 17](./assignment-17/question.png)
 
-**الحل** — [`solution.cpp`](./assignment-17/solution.cpp)
+**الحل (1)** — [`solution-pointer.cpp`](./assignment-17/solution-pointer.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    cout << "Pointer" << endl;
+
+    int numbers[] = {
+        1, 2, 3, 4, 5, 6, 7, 8, 9,
+        10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+        100, 101, 102
+    };
+
+    int* ptr = numbers;
+    int size = sizeof(numbers) / sizeof(numbers[0]);
+
+    for (int i = 0; i < size; i++)
+    {
+        if (*ptr < 10)
+        {
+            cout << "00";
+        }
+        else if (*ptr <= 20)
+        {
+            cout << "0";
+        }
+
+        cout << *ptr << endl;
+        ptr++;
+    }
+
+    return 0;
+}
+```
+
+**الحل (2)** — [`solution-printf.cpp`](./assignment-17/solution-printf.cpp)
+
+```cpp
+#include <stdio.h>
+
+int main()
+{
+    printf("Printf\n");
+
+    for (int number = 1; number <= 20; number++)
+    {
+        printf("%03d\n", number);
+    }
+
+    for (int number = 100; number <= 102; number++)
+    {
+        printf("%03d\n", number);
+    }
+
+    return 0;
+}
+```
+
+**الحل (3)** — [`solution-while.cpp`](./assignment-17/solution-while.cpp)
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    cout << "While" << endl;
+
+    int number = 1;
+
+    while (number <= 20)
+    {
+        if (number < 10)
+        {
+            cout << "00";
+        }
+        else
+        {
+            cout << "0";
+        }
+
+        cout << number << endl;
+        number++;
+    }
+
+    number = 100;
+
+    while (number <= 102)
+    {
+        cout << number << endl;
+        number++;
+    }
+
+    return 0;
+}
+```
+
+**الحل (4)** — [`solution.cpp`](./assignment-17/solution.cpp)
 
 ```cpp
 /*
@@ -952,7 +1052,27 @@ using namespace std;
 
 int main()
 {
-    
+    cout << "For" << endl;
+
+    for (int number = 1; number <= 20; number++)
+    {
+        if (number < 10)
+        {
+            cout << "00";
+        }
+        else
+        {
+            cout << "0";
+        }
+
+        cout << number << endl;
+    }
+
+    for (int number = 100; number <= 102; number++)
+    {
+        cout << number << endl;
+    }
+
     return 0;
 }
 ```
