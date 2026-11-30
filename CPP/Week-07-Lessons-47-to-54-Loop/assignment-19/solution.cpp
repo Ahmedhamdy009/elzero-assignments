@@ -29,6 +29,15 @@ using namespace std;
 
 int main()
 {
-    
+    for (int number = 100; number <= 1100; number += 100)
+    {
+        cout << number << endl;
+
+        if (number > 100 && number < 1100)
+        {
+            cout << number << endl;
+        }
+    }
+
     return 0;
 }
