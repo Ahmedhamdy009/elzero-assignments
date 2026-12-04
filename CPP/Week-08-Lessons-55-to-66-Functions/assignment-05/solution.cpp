@@ -12,6 +12,7 @@ thepower(2, 5) -> 32
 
 #include <iostream>
 using namespace std;
+v
 
 int main()
 {
