@@ -11,11 +11,16 @@ thepower(2, 5) -> 32
 */
 
 #include <iostream>
+#include <cmath>
 using namespace std;
-v
+
+int thepower(int Base, int Power)
+{
+    return pow(Base, Power);
+}
 
 int main()
 {
-    
+    cout << thepower(2, 5) << endl;
     return 0;
 }

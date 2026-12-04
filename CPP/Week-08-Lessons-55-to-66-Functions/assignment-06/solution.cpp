@@ -11,10 +11,33 @@ swapping("hero Of THe PROgramming")
 */
 
 #include <iostream>
+#include <string>
+#include <cctype>
 using namespace std;
+
+string swapping(string word)
+{
+    for (int i = 0; i < word.length(); i++)
+    {
+        if (word[i] == 'H' || word[i] == 'h')
+        {
+            continue;
+        }
+        else if (isupper(word[i]))
+        {
+            word[i] = tolower(word[i]);
+        }
+        else if (islower(word[i]))
+        {
+            word[i] = toupper(word[i]);
+        }
+    }
+
+    return word;
+}
 
 int main()
 {
-    
+    cout << swapping("hero Of THe PROgramming");
     return 0;
 }
