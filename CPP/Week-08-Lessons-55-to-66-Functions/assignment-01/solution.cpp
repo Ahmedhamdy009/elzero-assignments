@@ -14,9 +14,30 @@ calcSpecial(100, 300) -> 200
 
 #include <iostream>
 using namespace std;
+void calcSpecial(int Num1, int Num2)
+{
+
+    if (Num1 == Num2)
+    {
+        cout << Num1 + Num2;
+    }
+    else if (Num1 > Num2)
+    {
+        cout << Num1 - Num2;
+    }
+    else
+    {
+        cout << Num2 - Num1;
+    }
+}
 
 int main()
 {
-    
+    calcSpecial(40, 40);
+    cout << endl;
+    calcSpecial(200, 50);
+    cout << endl;
+    calcSpecial(100, 300);
+
     return 0;
 }
