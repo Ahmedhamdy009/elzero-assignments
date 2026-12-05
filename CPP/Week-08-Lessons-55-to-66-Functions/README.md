@@ -470,9 +470,27 @@ int main()
 #include <iostream>
 using namespace std;
 
+int MinPositive(int Numbers[], int NumsSize)
+{
+    int Min = 0;
+
+    for (int i = 0; i < NumsSize; i++)
+    {
+        if (Numbers[i] > 0 && (Min == 0 || Numbers[i] < Min))
+        {
+            Min = Numbers[i];
+        }
+    }
+
+    return Min;
+}
+
 int main()
 {
-    
+    int Numbers[] = {-10, -20, 15, 100, 10, 5, -50, 0};
+    int NumsSize = sizeof(Numbers) / sizeof(Numbers[0]);
+
+    cout << MinPositive(Numbers, NumsSize) << endl; // 5
     return 0;
 }
 ```
@@ -501,11 +519,30 @@ int main()
 */
 
 #include <iostream>
+#include <iterator>
 using namespace std;
+
+int FirstNegative(int Numbers[], int NumsSize)
+{
+    int LargestNegative = 0;
+
+    for (int i = 0; i < NumsSize; i++)
+    {
+        if (Numbers[i] < 0 && (LargestNegative == 0 || Numbers[i] > LargestNegative))
+        {
+            LargestNegative = Numbers[i];
+        }
+    }
+
+    return LargestNegative;
+}
 
 int main()
 {
-    
+    int Numbers[] = {-10, -20, 15, 100, 10, 5, -50, 0, -5, -10};
+    int NumsSize = sizeof(Numbers) / sizeof(Numbers[0]);
+
+    cout << FirstNegative(Numbers, NumsSize) << "\n"; // -5
     return 0;
 }
 ```
