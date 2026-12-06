@@ -630,11 +630,31 @@ greeting("Sameh")           -> Hello Sameh
 */
 
 #include <iostream>
+#include <string>
 using namespace std;
+
+string Greeting(string Name, string Gender = "")
+{
+    if (Gender == "Male")
+    {
+        return "Hello Mr " + Name;
+    }
+    else if (Gender == "Female")
+    {
+        return "Hello Miss " + Name;
+    }
+    else
+    {
+        return "Hello " + Name;
+    }
+}
 
 int main()
 {
-    
+    cout << Greeting("Osama", "Male") << "\n";  // Hello Mr Osama
+    cout << Greeting("Eman", "Female") << "\n"; // Hello Miss Eman
+    cout << Greeting("Sameh") << "\n";          // Hello Sameh
+
     return 0;
 }
 ```
@@ -670,11 +690,37 @@ calculate(10, 20, "Invalid")    -> 0
 */
 
 #include <iostream>
+#include <string>
 using namespace std;
+
+int Calculate(int Number1, int Number2, string Operation = "add")
+{
+    if (Operation == "add" || Operation == "a")
+    {
+        return Number1 + Number2;
+    }
+    else if (Operation == "subtract" || Operation == "s")
+    {
+        return Number1 - Number2;
+    }
+    else if (Operation == "multiply" || Operation == "m")
+    {
+        return Number1 * Number2;
+    }
+
+    return 0; // عملية غير معروفة
+}
 
 int main()
 {
-    
+    cout << Calculate(10, 20) << "\n";                  // 30
+    cout << Calculate(10, 20, "a") << "\n";             // 30
+    cout << Calculate(10, 20, "s") << "\n";             // -10
+    cout << Calculate(10, 20, "subtract") << "\n";      // -10
+    cout << Calculate(10, 20, "multiply") << "\n";      // 200
+    cout << Calculate(10, 20, "m") << "\n";             // 200
+    cout << Calculate(10, 20, "Invalid") << "\n";       // 0
+
     return 0;
 }
 ```

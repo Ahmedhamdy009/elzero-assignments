@@ -12,10 +12,30 @@ greeting("Sameh")           -> Hello Sameh
 */
 
 #include <iostream>
+#include <string>
 using namespace std;
+
+string Greeting(string Name, string Gender = "")
+{
+    if (Gender == "Male")
+    {
+        return "Hello Mr " + Name;
+    }
+    else if (Gender == "Female")
+    {
+        return "Hello Miss " + Name;
+    }
+    else
+    {
+        return "Hello " + Name;
+    }
+}
 
 int main()
 {
-    
+    cout << Greeting("Osama", "Male") << "\n";  // Hello Mr Osama
+    cout << Greeting("Eman", "Female") << "\n"; // Hello Miss Eman
+    cout << Greeting("Sameh") << "\n";          // Hello Sameh
+
     return 0;
 }
